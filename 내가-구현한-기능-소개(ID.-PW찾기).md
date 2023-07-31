@@ -155,7 +155,7 @@ public class MemberDAO {
 
 <img width="700" alt="newlight_아이디 찾기01" src="https://github.com/occidere/TIL/assets/126244836/ad1ad1cf-fd06-46f2-aa9b-5e3ecd45a5f5">
 
-<img width="700" alt="newlight_아이디 찾기02" src="https://github.com/occidere/TIL/assets/126244836/db9df2ea-9dbc-439b-8fea-5184b36537bc">
+<img width="700" alt="newlight_아이디 찾기02" src="https://github.com/occidere/TIL/assets/126244836/cc047c38-f4f1-4f11-8ea0-c6d9d777875c">
 
 <img width="700" alt="newlight_아이디 찾기03" src="https://github.com/occidere/TIL/assets/126244836/d13ca9a0-b0bc-438d-96a2-6bb1c0cc8575">
 
@@ -295,7 +295,7 @@ public class MemberDAO {
 
 <img width="700" alt="newlight_비밀번호 찾기01" src="https://github.com/occidere/TIL/assets/126244836/a33d14b1-3985-47ab-9918-06bb8b96dfc3">
 
-<img width="700" alt="newlight_비밀번호 찾기02" src="https://github.com/occidere/TIL/assets/126244836/4eaecce0-f943-4d7d-966b-548efb4ffd29">
+<img width="700" alt="newlight_비밀번호 찾기02" src="https://github.com/occidere/TIL/assets/126244836/ba71b882-855f-4efd-8b78-5e2307eed68d">
 
 <img width="700" alt="newlight_비밀번호 찾기03" src="https://github.com/occidere/TIL/assets/126244836/abfd67bc-535d-41fb-a50d-788c30c33702">
 </div>
